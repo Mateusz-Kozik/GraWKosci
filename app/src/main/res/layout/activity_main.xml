@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="#F5F5DC"
+    android:padding="12dp">
+
+    <!-- Nagłówek -->
+    <TextView
+        android:id="@+id/tvNaglowek"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Gra w kości. Autor: Mateusz Kozik"
+        android:textColor="#FFFFFF"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:background="#A52A2A"
+        android:padding="18dp" />
+
+    <!-- Przycisk rzucania kośćmi -->
+    <Button
+        android:id="@+id/btnRzuc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="RZUĆ KOŚĆMI"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:backgroundTint="#D2691E"
+        android:layout_marginTop="25dp" />
+
+    <!-- Poziomy układ pięciu kości -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="#FFFFFF"
+        android:layout_marginTop="25dp"
+        android:padding="5dp">
+
+        <ImageView
+            android:id="@+id/kosc1"
+            android:layout_width="0dp"
+            android:layout_height="100dp"
+            android:layout_weight="1"
+            android:src="@drawable/question"
+            android:scaleType="fitCenter"
+            android:contentDescription="Pierwsza kość" />
+
+        <ImageView
+            android:id="@+id/kosc2"
+            android:layout_width="0dp"
+            android:layout_height="100dp"
+            android:layout_weight="1"
+            android:src="@drawable/question"
+            android:scaleType="fitCenter"
+            android:contentDescription="Druga kość" />
+
+        <ImageView
+            android:id="@+id/kosc3"
+            android:layout_width="0dp"
+            android:layout_height="100dp"
+            android:layout_weight="1"
+            android:src="@drawable/question"
+            android:scaleType="fitCenter"
+            android:contentDescription="Trzecia kość" />
+
+        <ImageView
+            android:id="@+id/kosc4"
+            android:layout_width="0dp"
+            android:layout_height="100dp"
+            android:layout_weight="1"
+            android:src="@drawable/question"
+            android:scaleType="fitCenter"
+            android:contentDescription="Czwarta kość" />
+
+        <ImageView
+            android:id="@+id/kosc5"
+            android:layout_width="0dp"
+            android:layout_height="100dp"
+            android:layout_weight="1"
+            android:src="@drawable/question"
+            android:scaleType="fitCenter"
+            android:contentDescription="Piąta kość" />
+
+    </LinearLayout>
+
+    <!-- Wynik bieżącego losowania -->
+    <TextView
+        android:id="@+id/tvWynikLosowania"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Wynik tego losowania: 0"
+        android:textSize="21sp"
+        android:textColor="#000000"
+        android:gravity="center"
+        android:layout_marginTop="30dp" />
+
+    <!-- Wynik całej gry -->
+    <TextView
+        android:id="@+id/tvWynikGry"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Wynik gry: 0"
+        android:textSize="21sp"
+        android:textColor="#000000"
+        android:gravity="center"
+        android:layout_marginTop="15dp" />
+
+    <!-- Przycisk resetowania -->
+    <Button
+        android:id="@+id/btnReset"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="RESETUJ WYNIK"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:backgroundTint="#D2691E"
+        android:layout_marginTop="30dp" />
+
+</LinearLayout>
